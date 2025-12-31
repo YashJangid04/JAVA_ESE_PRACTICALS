@@ -1,0 +1,5 @@
+com/example/teacher/DepartmentApplication.class
+com/example/teacher/controller/DepartmentController.class
+com/example/teacher/repository/DepartmentRepository.class
+com/example/teacher/model/Department.class
+com/example/teacher/service/DepartmentService.class
